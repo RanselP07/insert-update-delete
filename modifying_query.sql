@@ -21,7 +21,7 @@ FROM products INNER JOIN suppliers
 
 /* 4. Raise the price of your new product by 15%. */
 UPDATE products
-SET UnitPrice = (UnitPrice + (UnitPrice * .15))
+SET UnitPrice = UnitPrice * 1.15
 WHERE SupplierID = 30;
 
 /*CHECK*/
